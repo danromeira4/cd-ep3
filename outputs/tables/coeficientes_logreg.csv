@@ -1,0 +1,120 @@
+,0
+tipo_acidente_Incêndio,-3.8535764137076334
+tipo_acidente_Atropelamento de Pedestre,2.2202478039098197
+tipo_acidente_Engavetamento,-1.6204701699840107
+tipo_acidente_Colisão frontal,1.5659578915632177
+tipo_acidente_Eventos atípicos,1.0259537485956889
+uf_AP,-0.8052580577415321
+uf_RO,-0.7708372042859122
+uf_AC,-0.768170896947374
+uf_MA,0.7578148887799685
+causa_acidente_Avarias e/ou desgaste excessivo no pneu,-0.7529397537125417
+causa_acidente_Condutor deixou de manter distância do veículo da frente,-0.6880400952391162
+causa_acidente_Trafegar com motocicleta (ou similar) entre as faixas,0.6583961085011711
+tipo_acidente_Colisão lateral mesmo sentido,-0.6465494859132312
+fase_dia_Pleno dia,-0.6124722161340308
+uf_DF,-0.6049823033247076
+uso_solo_Sim,-0.5868983217202375
+causa_acidente_Velocidade Incompatível,0.5823040417342884
+causa_acidente_Desrespeitar a preferência no cruzamento,-0.5630852866204841
+causa_acidente_Demais falhas mecânicas ou elétricas,-0.5612075291190425
+tipo_acidente_Saída de leito carroçável,0.5608485010485832
+tracado_rotatória,-0.5371731202993619
+tipo_acidente_Colisão com objeto,0.5017219876897102
+tracado_ponte,0.48985232343219703
+tracado_reta,0.47531297156432234
+br_163,-0.4661583840941977
+uf_PA,0.4649356891011608
+tracado_curva,0.46437328879927264
+uf_CE,0.4589653328672626
+causa_acidente_Transitar na contramão,0.45633120896557544
+veiculos,0.4552328869337308
+uf_MT,-0.4466723590292333
+tipo_acidente_Colisão lateral sentido oposto,-0.4405057394319049
+condicao_metereologica_Garoa/Chuvisco,-0.4295273672087189
+uf_RR,0.42361517741476434
+tracado_túnel,0.41812263497185476
+tracado_declive,0.40980097019192996
+tracado_desvio_temporário,-0.4051946869618516
+uf_AL,0.39427802788143634
+causa_acidente_Ingestão de álcool pelo condutor,-0.39047853211469435
+causa_acidente_Ausência de reação do condutor,0.35787531791089716
+tipo_acidente_Atropelamento de Animal,0.35309692380940794
+tipo_pista_Dupla,-0.3481449676639524
+uf_SC,-0.3431188778671899
+uf_AM,-0.3261417718054558
+uf_PE,0.31166816574229644
+tipo_acidente_OUTRAS,-0.308173453683706
+causa_acidente_Ultrapassagem Indevida,0.29953272320666086
+tipo_acidente_Colisão traseira,-0.29019541910902047
+causa_acidente_Condutor Dormindo,-0.2741396840933447
+tracado_aclive,0.25291459656971255
+latitude,0.2513169188145926
+pessoas,0.25007864086261333
+uf_PI,0.23544027511969495
+tracado_interseção_de_vias,-0.22190866140222204
+causa_acidente_Acessar a via sem observar a presença dos outros veículos,0.21550447835798503
+uf_SE,0.2088436459112986
+causa_acidente_OUTRAS,0.19974937583995747
+condicao_metereologica_Chuva,-0.19900993136038045
+uf_RS,-0.19778591463716325
+uf_BA,0.18685551804141404
+causa_acidente_Reação tardia ou ineficiente do condutor,0.17423733782948836
+br_230,-0.1640291509011507
+uf_MG,-0.16272370886360285
+longitude,-0.16003023249578832
+condicao_metereologica_Vento,-0.1591481586279051
+br_153,-0.15549156280381565
+uf_RN,0.15190582943779468
+tipo_pista_Múltipla,-0.14559823302844366
+br_277,0.1436270894146919
+dia_semana_quinta-feira,-0.14132967196385218
+causa_acidente_Animais na Pista,-0.14082213009335615
+dia_semana_sexta-feira,-0.14025373295479535
+br_364,-0.1401225910741205
+dia_semana_quarta-feira,-0.13513922003987738
+causa_acidente_Manobra de mudança de faixa,-0.1346018195562124
+dia_semana_segunda-feira,-0.13369198360570408
+br_316,0.13329770322212917
+tipo_acidente_Queda de ocupante de veículo,0.13274174707083405
+uf_PB,0.12777243787649145
+br_60,-0.12461510397279062
+condicao_metereologica_Sol,0.11951155123861218
+uf_SP,-0.11101860341746812
+condicao_metereologica_Nevoeiro/Neblina,-0.10634862006025617
+dia_semana_terça-feira,-0.10168005331113751
+tipo_acidente_Capotamento,0.10038765927630598
+uf_TO,0.09892171711583134
+condicao_metereologica_Céu Claro,0.09709782330340419
+fase_dia_Plena Noite,0.0938214055588139
+condicao_metereologica_Ignorado,0.09360632502414251
+tipo_acidente_Colisão transversal,0.08737464502321635
+uf_MS,0.08718054416685814
+br_376,-0.07908968377430102
+minutos_dia,-0.07777094560564646
+br_40,0.07408418719571112
+fase_dia_Anoitecer,-0.07359021024808254
+br_381,0.07335952805833958
+uf_GO,0.06885944891513351
+tracado_retorno_regulamentado,-0.06775756398970781
+tipo_pista_Simples,-0.06764103751048739
+dia_semana_domingo,0.061951964535573945
+km,0.052180055785645704
+tipo_acidente_Tombamento,0.04975553563994694
+br_470,0.039809382316298055
+br_282,0.03704033282400639
+fase_dia_Amanhecer,0.030856782620473016
+br_OUTRAS,0.03068044697106187
+br_101,0.02979565742264781
+condicao_metereologica_Nublado,0.02961947356369783
+uf_ES,0.028914543811451348
+dia_semana_sábado,0.028758459136999582
+uf_PR,-0.02642833029957043
+uso_solo_Não,0.02551408351740593
+mes,-0.021835757568088674
+br_116,0.016164912203317155
+tracado_em_obras,0.013576599415106123
+br_262,-0.00973700121062119
+condicao_metereologica_Neve,-0.0071853340754407715
+uf_RJ,-0.004217452166440254
+tracado_viaduto,0.0013460226191917642

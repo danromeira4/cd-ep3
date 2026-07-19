@@ -1,0 +1,14 @@
+etapa,valor
+base_completa,73156.0
+subamostra_removida,500.0
+alvo_nulo_removido,1.0
+coordenadas_invalidas_removidas,1.0
+registros_modelagem,72654.0
+n_preditores_brutos,28.0
+prevalencia_fatal,0.0714
+treino,50857.0
+validacao,10898.0
+teste,10899.0
+fatal_treino,3630.0
+fatal_validacao,778.0
+fatal_teste,778.0

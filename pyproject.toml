@@ -1,0 +1,14 @@
+[project]
+name = "cdep3"
+version = "0.1.0"
+description = "EP3 - Execução do estudo com Aprendizado de Máquina (ACH2177)"
+requires-python = ">=3.10"
+dependencies = [
+    "markdown>=3.5",
+    "matplotlib>=3.8",
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "pyyaml>=6.0",
+    "scikit-learn>=1.4",
+    "weasyprint>=60.0",
+]

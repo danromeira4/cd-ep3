@@ -1,0 +1,8 @@
+componente,versao
+python,3.10.12
+sistema,Linux 6.8.0-124-generic
+processador_nucleos,2
+numpy,2.2.6
+pandas,2.3.3
+scikit_learn,1.7.2
+matplotlib,3.10.9
